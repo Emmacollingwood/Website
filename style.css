@@ -1,0 +1,29 @@
+/*************** Reset *********************/
+
+mobilsite imgs {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+* {
+  color: #754147;
+  background-color: #dbb2b7;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+colors fonts {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+p {
+  font-size: 1.2rem;
+  margin-block: 0.8rem;
+}
+main {
+  padding: 10px;
+}
